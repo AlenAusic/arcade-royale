@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcade Royale</title>
+<meta name="description" content="A free merge tower defence game for iPhone. Support, privacy and terms.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="wide">
+<a class="home" href="./"><img src="icon.png" alt="">Arcade Royale</a>
+<a href="./#support">Support</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+</nav>
+<main>
+<section class="hero"><div class="wide">
+<div>
+<h1>The old arcade is fighting back</h1>
+<p>Summon arcade cabinets, windup toys and kitchen appliances. Merge matching pairs into something stronger, and keep the glitches away from the gold gate.</p>
+<span class="soon">Coming soon to iPhone</span>
+</div>
+<figure class="phone"><video src="clip.mp4" poster="clip.jpg" muted loop playsinline aria-label="Ten seconds of a duel: two yards full of small machines fight off a boss"></video></figure>
+</div></section>
+
+<section class="play wide">
+<h2>Defend a yard, or break into one</h2>
+<div><h3>Duel</h3><p>Beat computer rivals who each bring their own deck and a big mouth.</p></div>
+<div><h3>Campaign</h3><p>20 levels across five yards, with five bosses to outsmart. Then come the hard versions.</p></div>
+<div><h3>Raid</h3><p>Switch sides. You send the glitches, and a rival has to stop you.</p></div>
+<div><h3>Co-op</h3><p>Share one pool of lives with a robot partner who asks for help.</p></div>
+<div><h3>Daily yard</h3><p>A new yard every day, the same for everyone, with a leaderboard.</p></div>
+<div><h3>Free</h3><p>No ads, no purchases and no account. It also plays offline.</p></div>
+</section>
+
+<section class="help" id="support"><div class="wide">
+<h2>Support</h2>
+<p style="margin-top:14px">Found a bug, stuck on a level, or have an idea? Write to me, and say which iPhone and iOS version you have.</p>
+<a class="mail" href="mailto:alen@ausic.co?subject=Arcade%20Royale">alen@ausic.co</a>
+<div class="faq">
+<div><h3>I have a new iPhone. Where is my progress?</h3><p>It's kept in your own iCloud. Sign in with the same Apple Account, make sure iCloud is on for the game, open it and give it a minute.</p></div>
+<div><h3>My iPhone gets warm, or the battery drains quickly</h3><p>Open Settings in the game and choose fewer frames per second. 30 uses the least power.</p></div>
+<div><h3>Can I turn off sound, vibration or motion?</h3><p>Yes, each one separately in the game's Settings. Quiet mode, Bigger buttons and Left-handed are there too.</p></div>
+<div><h3>How do I play against a friend?</h3><p>Play a yard from a code, then send your friend the code or your whole run. They get the same yard with the same luck.</p></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wide"><span>© 2026 Alen Ausic</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="mailto:alen@ausic.co?subject=Arcade%20Royale">alen@ausic.co</a></div></footer>
+<script>
+const clip = document.querySelector("video");
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (still) clip.controls = true; else clip.play().catch(() => { clip.controls = true; });
+clip.addEventListener("click", () => { if (!clip.controls) clip.paused ? clip.play() : clip.pause(); });
+</script>
+</body>
+</html>
